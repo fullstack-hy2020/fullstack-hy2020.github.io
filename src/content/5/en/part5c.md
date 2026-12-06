@@ -244,10 +244,12 @@ const element = screen.getByText(
 )
 ```
 
-or we could use the _findByText_ method:
+If the text appears asynchronously, we can wait for it with _findByText_. It uses the same text matching rules as _getByText_, so this substring search still needs the _exact: false_ option.
 
 ```js
-const element = await screen.findByText('Does not work anymore :(')
+const element = await screen.findByText(
+  'Does not work anymore :(', { exact: false }
+)
 ```
 
 It is important to notice that, unlike the other _ByText_ methods, _findByText_ returns a promise!
