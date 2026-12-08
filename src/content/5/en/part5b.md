@@ -243,7 +243,7 @@ This time the children are rendered in the code that is used for rendering the c
 </div>
 ```
 
-Unlike the "normal" props we've seen before, <i>children</i> is automatically added by React and always exists. If a component is defined with an automatically closing _/>_ tag, like this:
+Unlike the "normal" props we've seen before, <i>children</i> is automatically added by React. If a component is defined with an automatically closing _/>_ tag, like this:
 
 ```js
 <Note
@@ -253,7 +253,7 @@ Unlike the "normal" props we've seen before, <i>children</i> is automatically ad
 />
 ```
 
-Then <i>props.children</i> is an empty array.
+Then <i>props.children</i> is <i>undefined</i>.
 
 The <i>Togglable</i> component is reusable and we can use it to add similar visibility toggling functionality to the form that is used for creating new notes.
 
