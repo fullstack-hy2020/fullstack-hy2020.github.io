@@ -459,7 +459,7 @@ Would it be possible to modify the application so that _Note_ receives only the 
 ```js
 import { useParams, useNavigate } from 'react-router-dom'
 
-const Note = ({ note, id, toggleImportanceOf, deleteNote }) => {  // highlight-line
+const Note = ({ note,  toggleImportanceOf, deleteNote }) => {  // highlight-line
   const id = useParams().id
   const navigate = useNavigate()
 
