@@ -639,8 +639,8 @@ describe('Note app', () => {
         await page.getByRole('button', { name: 'make not important' }).click()
         await expect(page.getByText('make important')).toBeVisible()
       })
-    // highlight-end
     })
+    // highlight-end
   })
 })
 ```
