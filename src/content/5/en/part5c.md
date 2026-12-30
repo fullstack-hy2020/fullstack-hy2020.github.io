@@ -244,7 +244,7 @@ const element = screen.getByText(
 )
 ```
 
-or we could use the _findByText_ method:
+If the text appears on the screen only after a while, we can wait for it with the _findByText_ method:
 
 ```js
 const element = await screen.findByText(
