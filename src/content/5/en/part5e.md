@@ -449,7 +449,7 @@ There is one slightly annoying issue with the app. The _Note_ component receives
 ```js
 const Note = ({ notes, toggleImportance }) => { 
   const id = useParams().id
-  const note = notes.find(n => n.id === Number(id))
+  const note = notes.find(n => n.id === id)
   // ...
 }
 ```
