@@ -301,7 +301,7 @@ When the browser navigates to the unique URL of a note, e.g., <i>/notes/12345</i
 ```js
 import { useParams } from 'react-router-dom' // highlight-line
 
-const Note = ({ notes, toggleImportance }) => {
+const Note = ({ notes, toggleImportanceOf }) => {
   // highlight-start
   const id = useParams().id
   const note = notes.find(n => n.id === id)
@@ -312,7 +312,7 @@ const Note = ({ notes, toggleImportance }) => {
   return (
     <li className="note">
       <span>{note.content}</span>
-      <button onClick={() => toggleImportance(id)}>{label}</button>
+      <button onClick={() => toggleImportanceOf(id)}>{label}</button>
     </li>
   )
 }
@@ -447,7 +447,7 @@ const NoteForm = ({ createNote }) => {
 There is one slightly annoying issue with the app. The _Note_ component receives <i>all notes</i> as props, even though it only displays the one whose <i>id</i> matches the parameterized part of the URL:
 
 ```js
-const Note = ({ notes, toggleImportance }) => { 
+const Note = ({ notes, toggleImportanceOf }) => { 
   const id = useParams().id
   const note = notes.find(n => n.id === Number(id))
   // ...
